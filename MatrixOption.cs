@@ -186,6 +186,6 @@ OnInternalPropertyChanged(
 }
 
 
-}   //  End op class  MatrixOption
+}   //  End of class  MatrixOption
 
 }   //  End of namespace  WpfControl.Editor

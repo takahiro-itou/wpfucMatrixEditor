@@ -126,7 +126,6 @@ OnInternalPropertyChanged(
 }
 
 
-
-}   //  End op class  MatrixLayout
+}   //  End of class  MatrixLayout
 
 }   //  End of namespace  WpfControl.Editor
