@@ -621,6 +621,6 @@ private   System.Boolean    m_flagColCacheEnabled;
 private   System.Boolean    m_flagRowCacheEnabled;
 
 
-}   //  End op class  MatrixDisplay
+}   //  End of class  MatrixDisplay
 
 }   //  End of namespace  WpfControl.Editor
