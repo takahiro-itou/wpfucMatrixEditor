@@ -16,6 +16,8 @@ using   System.Collections;
 using   System.Windows;
 using   System.Windows.Controls;
 
+using   WpfHelper.Views.Options;
+
 
 namespace  WpfControl.Editor  {
 
