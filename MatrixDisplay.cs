@@ -18,6 +18,7 @@ using   System.Windows.Controls;
 using   System.Windows.Media;
 
 using   WpfHelper.Controls;
+using   WpfHelper.Views.Options;
 
 
 namespace  WpfControl.Editor  {
@@ -135,9 +136,9 @@ public  int  Columns  {
 /**   レイアウトに関する設定をまとめたプロパティ。
 **
 **/
-public  MatrixLayout   Layouts
+public  GridViewLayout   Layouts
 {
-    get { return  (MatrixLayout)GetValue(LayoutsProperty); }
+    get { return  (GridViewLayout)GetValue(LayoutsProperty); }
     set { SetValue(LayoutsProperty, value); }
 }
 
@@ -190,7 +191,7 @@ DependencyProperty.RegisterAttached(
 
 public  static  readonly  DependencyProperty  LayoutsProperty =
 DependencyProperty.Register(
-    nameof(Layouts), typeof(MatrixLayout), typeof(MatrixDisplay),
+    nameof(Layouts), typeof(GridViewLayout), typeof(MatrixDisplay),
     new FrameworkPropertyMetadata(
             null, AFFECTS_RENDER, OnLayoutsChanged, CoerceLayouts)
 );
@@ -520,7 +521,7 @@ private  static  object
 CoerceLayouts(DependencyObject d, object baseValue)
 {
     if ( baseValue == null ) {
-        return  new MatrixLayout();
+        return  new GridViewLayout();
     }
     return ( baseValue );
 }
@@ -563,10 +564,10 @@ OnLayoutsChanged(
         DependencyPropertyChangedEventArgs  e)
 {
     if ( d is MatrixDisplay display ) {
-        if ( e.OldValue is MatrixLayout oldLayouts ) {
+        if ( e.OldValue is GridViewLayout oldLayouts ) {
             oldLayouts.PropertyChanged -= display.OnLayoutsPropertyChanged;
         }
-        if ( e.NewValue is MatrixLayout newLayouts ) {
+        if ( e.NewValue is GridViewLayout newLayouts ) {
             newLayouts.PropertyChanged += display.OnLayoutsPropertyChanged;
        }
     }

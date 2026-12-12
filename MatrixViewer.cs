@@ -16,6 +16,8 @@ using   System.Collections;
 using   System.Windows;
 using   System.Windows.Controls;
 
+using   WpfHelper.Views.Options;
+
 
 namespace  WpfControl.Editor  {
 
@@ -76,8 +78,8 @@ public  ScrollBarVisibility  HorizontalScrollBarVisibility
     set { SetValue(HorizontalScrollBarVisibilityProperty, value); }
 }
 
-public  MatrixLayout  Layouts {
-    get { return  (MatrixLayout)GetValue(LayoutsProperty); }
+public  GridViewLayout  Layouts {
+    get { return  (GridViewLayout)GetValue(LayoutsProperty); }
     set { SetValue(LayoutsProperty, value); }
 }
 
