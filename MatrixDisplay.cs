@@ -151,9 +151,9 @@ public  MatrixCellData[]?  MatrixData  {
 /**   表示等に関する設定をまとめたプロパティ。
 **
 **/
-public  MatrixOption  Options
+public  GridViewOption  Options
 {
-    get { return  (MatrixOption)GetValue(OptionsProperty); }
+    get { return  (GridViewOption)GetValue(OptionsProperty); }
     set { SetValue(OptionsProperty, value); }
 }
 
@@ -205,7 +205,7 @@ DependencyProperty.Register(
 
 public  static  readonly  DependencyProperty  OptionsProperty =
 DependencyProperty.Register(
-    nameof(Options), typeof(MatrixOption), typeof(MatrixDisplay),
+    nameof(Options), typeof(GridViewOption), typeof(MatrixDisplay),
     new FrameworkPropertyMetadata(
             null, AFFECTS_RENDER, OnOptionsChanged, CoerceOptions)
 );
@@ -534,7 +534,7 @@ private  static  object
 CoerceOptions(DependencyObject d, object baseValue)
 {
     if ( baseValue == null ) {
-        return  new MatrixOption();
+        return  new GridViewOption();
     }
     return ( baseValue );
 }
@@ -585,10 +585,10 @@ OnOptionsChanged(
         DependencyPropertyChangedEventArgs  e)
 {
     if ( d is MatrixDisplay display ) {
-        if ( e.OldValue is MatrixOption oldOptions ) {
+        if ( e.OldValue is GridViewOption oldOptions ) {
             oldOptions.PropertyChanged -= display.OnOptionsPropertyChanged;
         }
-        if ( e.NewValue is MatrixOption newOptions ) {
+        if ( e.NewValue is GridViewOption newOptions ) {
             newOptions.PropertyChanged += display.OnOptionsPropertyChanged;
        }
     }

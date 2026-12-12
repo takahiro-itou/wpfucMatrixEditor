@@ -88,8 +88,8 @@ public  IList  MatrixData  {
     set { SetValue(MatrixDataProperty, value); }
 }
 
-public  MatrixOption  Options {
-    get { return  (MatrixOption)GetValue(OptionsProperty); }
+public  GridViewOption  Options {
+    get { return  (GridViewOption)GetValue(OptionsProperty); }
     set { SetValue(OptionsProperty, value); }
 }
 
