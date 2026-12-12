@@ -76,8 +76,8 @@ public  ScrollBarVisibility  HorizontalScrollBarVisibility
     set { SetValue(HorizontalScrollBarVisibilityProperty, value); }
 }
 
-public  MatrixLayout  Layouts {
-    get { return  (MatrixLayout)GetValue(LayoutsProperty); }
+public  GridViewLayout  Layouts {
+    get { return  (GridViewLayout)GetValue(LayoutsProperty); }
     set { SetValue(LayoutsProperty, value); }
 }
 
